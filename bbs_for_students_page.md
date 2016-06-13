@@ -26,5 +26,5 @@
 
 ## 参考
 適当に調べたので参考にしてください。  
-<http://cb21dev.github.io/blog/2013/08/26/django-tutorial-02/>  
-<http://www.gesource.jp/programming/python/django/t002.html>
+- <http://cb21dev.github.io/blog/2013/08/26/django-tutorial-02/>
+- <http://www.gesource.jp/programming/python/django/t002.html>
