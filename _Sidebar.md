@@ -7,6 +7,7 @@
 - [[ログイン画面|login_page]]
 
 教室参加者のみが見ることができるページ
+- [[Top(ログイン後)|]]
 - [[授業資料配布|lecture_document_download_page]]
 - [[生徒用掲示板|bbs_for_students_page]]
 - [[メール閲覧|]]
