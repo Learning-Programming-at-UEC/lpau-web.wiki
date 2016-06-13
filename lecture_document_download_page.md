@@ -11,6 +11,7 @@
   + 上手くいかなければstaticの下に置いていく感じになる...と思われる
 
 ## 参考
-適当に調べたので参考にしてください。
-<http://docs.djangoproject.jp/en/latest/topics/http/file-uploads.html>  
-<http://flame-blaze.net/archives/5083>
+適当に調べたので参考にしてください。  
+- <http://docs.djangoproject.jp/en/latest/howto/static-files.html>
+- <http://docs.djangoproject.jp/en/latest/topics/http/file-uploads.html>
+- <http://flame-blaze.net/archives/5083>
